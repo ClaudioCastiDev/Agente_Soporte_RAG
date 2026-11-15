@@ -1,0 +1,5 @@
+Compatibilidad de accesorios (documento ficticio de ejemplo)
+
+Las brocas de vástago hexagonal de 1/4 de pulgada son compatibles con atornilladores de impacto.
+Las baterías de 18 V serie A solo funcionan con herramientas de la serie A.
+Los discos de corte de 115 mm son compatibles con esmeriles angulares de 4 1/2 pulgadas.
