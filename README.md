@@ -72,7 +72,6 @@ documents/                   documentos de ejemplo
 ```
 
 ## Pruebas
-## Pruebas
 
 ```bash
 pytest
@@ -101,3 +100,7 @@ No se verificó la búsqueda web (SerpAPI) ni el cambio al modelo de respaldo co
 - Los límites de la capa gratuita cambian, y Google puede usar los datos enviados para mejorar sus productos: usa solo documentos ficticios o públicos.
 - Los embeddings locales (all-MiniLM-L6-v2) se descargan en la primera ejecución (~80 MB) y funcionan mejor en inglés que en español.
 - No incluye autenticación ni límites de uso, por lo que no está pensado para exponerse públicamente tal cual.
+
+## Autor
+
+Claudio Castillo · [GitHub](https://github.com/ClaudioCastiDev) · [LinkedIn](https://www.linkedin.com/in/claudiocastilloh)
